@@ -1,0 +1,2 @@
+{"tag": "base", "model": "Qwen/Qwen3-4B-Thinking-2507", "n": 200, "correct": 80, "accuracy": 0.4, "votes": 3, "max_tokens": 2048}
+{"tag": "ft", "model": "qwen3-4b-ft-merged", "n": 200, "correct": 111, "accuracy": 0.555, "votes": 3, "max_tokens": 2048}

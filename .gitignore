@@ -1,0 +1,15 @@
+# Model weights live on the HuggingFace Hub, not in git
+qwen3-4b-ft-merged/
+qwen3-4b-ft-merged-fresh/
+qwen3-4b-ft/
+
+# Logs & caches
+*.log
+*.out
+__pycache__/
+.DS_Store
+.venv/
+
+# Large/auto-generated eval artifacts (kept results summary only)
+eval_details_*.jsonl
+123.txt
